@@ -23,7 +23,7 @@
   "devDependencies": {
     "chai": "^3.4.1",
     "eslint": "^8.11.0",
-    "eslint-config-godaddy": "^7.1.1",
+    "eslint-config-godaddy": "^8.0.2",
     "mocha": "^10.6.0",
     "sinon": "^18.0.0"
   },
