@@ -25,7 +25,7 @@
     "eslint": "^8.11.0",
     "eslint-config-godaddy": "^7.1.1",
     "mocha": "^10.6.0",
-    "sinon": "^18.0.0"
+    "sinon": "^21.0.0"
   },
   "engines": {
     "node": ">=10.0.0"
